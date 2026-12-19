@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RYDEX ONE by Grid &amp; Gears: round navigation for your motorcycle</title>
+  <meta name="description" content="RYDEX ONE is a round 1.75-inch AMOLED navigation display for your motorcycle handlebar. Plan the ride on your phone, then ride with turn-by-turn on the bar. A working prototype by Grid & Gears, Bengaluru.">
+  <meta name="theme-color" content="#07090d">
+  <meta property="og:title" content="RYDEX ONE by Grid & Gears">
+  <meta property="og:description" content="Round turn-by-turn navigation for your motorcycle handlebar. Working prototype, Bengaluru.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/device-nav.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="Grid &amp; Gears home">GRID <span>&amp;</span> GEARS</a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#mount">Mount</a>
+      <a href="#screens">Screens</a>
+      <a href="#inside">Inside</a>
+      <a class="nav-cta" href="#updates">Get updates</a>
+    </nav>
+    <div class="nav-progress" aria-hidden="true"><i></i></div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero dark" id="rydex">
+      <div class="hero-copy">
+        <img class="hero-logo rise" style="--d:0" src="assets/rydex-logo-dark.png" alt="RYDEX" width="180">
+        <p class="kicker rise" style="--d:1">RYDEX ONE · Working prototype</p>
+        <h1 class="rise" style="--d:2">Your next turn.<br><span class="accent">Nothing in the way.</span></h1>
+        <p class="lede rise" style="--d:3">A round 1.75″ AMOLED navigation display for your motorcycle handlebar. Plan the ride on your phone, then ride with turn-by-turn right in front of you.</p>
+        <div class="ctas rise" style="--d:4">
+          <a class="btn primary" href="#film">Watch the film</a>
+          <a class="btn ghost" href="#updates">Follow the build</a>
+        </div>
+      </div>
+      <div class="hero-device rise" style="--d:2">
+        <div class="glow" aria-hidden="true"></div>
+        <img id="heroDevice" src="assets/device-nav.webp" alt="RYDEX ONE showing a turn-by-turn instruction and live road map" width="719" height="1000" fetchpriority="high">
+      </div>
+      <a class="scroll-cue" href="#stats" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats dark" id="stats" aria-label="Key numbers">
+      <div class="stat reveal"><b data-count="1.75" data-dec="2">1.75″</b><span>round AMOLED display</span></div>
+      <div class="stat reveal"><b data-count="466">466</b><span>× 466 pixels</span></div>
+      <div class="stat reveal"><b>¼</b><span>turn to lock it on the bar</span></div>
+      <div class="stat reveal"><b data-count="2">2</b><span>physical buttons, no touchscreen</span></div>
+    </section>
+
+    <!-- FILM -->
+    <section class="film dark" id="film">
+      <div class="film-frame reveal">
+        <video src="assets/rydex-intro.mp4" poster="assets/rydex-intro-poster.jpg" controls playsinline preload="none" aria-label="RYDEX ONE intro film, 28 seconds"></video>
+      </div>
+      <div class="film-copy reveal">
+        <p class="kicker">The film</p>
+        <h2>28 seconds of <span class="accent">RYDEX ONE.</span></h2>
+        <p>Every screen in the film is the real firmware running, and every part comes from the real design.</p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how dark" id="how">
+      <div class="section-head reveal">
+        <p class="kicker">How it works</p>
+        <h2>Plan it. Pocket it. <span class="accent">Ride.</span></h2>
+      </div>
+      <ol class="how-steps">
+        <li class="how-step reveal">
+          <div class="how-media"><figure class="phone-frame"><img src="assets/phone-search.webp" alt="Searching for a destination in the RYDEX app" width="692" height="1498" loading="lazy"></figure></div>
+          <span class="how-n">01</span>
+          <h3>Plan on your phone</h3>
+          <p>Search where you're going in the RYDEX app and see the route, distance and time.</p>
+        </li>
+        <li class="how-step reveal">
+          <div class="how-media"><figure class="phone-frame"><img src="assets/phone-route.webp" alt="RYDEX app showing a 7 min, 3.0 km route on the map" width="692" height="1498" loading="lazy"></figure></div>
+          <span class="how-n">02</span>
+          <h3>Start, lock, pocket</h3>
+          <p>Start the route, lock your phone and put it away. Offline maps in the Android app keep it going when the signal drops.</p>
+        </li>
+        <li class="how-step reveal">
+          <div class="how-media device"><img src="assets/device-nav.webp" alt="RYDEX ONE showing the next turn" width="719" height="1000" loading="lazy"></div>
+          <span class="how-n">03</span>
+          <h3>Ride with your eyes up</h3>
+          <p>Turns, distance to the next turn and your speed arrive on the bar over Bluetooth.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- TWIST (scroll scrub) -->
+    <section class="scrub light" id="mount" data-seq="twist" aria-label="Twist-lock mount">
+      <div class="sticky">
+        <div class="scrub-copy">
+          <p class="kicker">Twist-lock mount</p>
+          <h2 class="stepper">
+            <span data-from="-9" data-to="0.37">Drop it on.</span>
+            <span data-from="0.37" data-to="0.74">Give it a quarter turn.</span>
+            <span data-from="0.74" data-to="9" class="accent">Locked in.</span>
+          </h2>
+          <p>A quarter-turn bayonet holds RYDEX on its base. The clamp fits 22.2 mm (7/8″) handlebars, and the knuckle angles the display toward you.</p>
+          <div class="scrub-bar" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="scrub-stage"><canvas aria-label="RYDEX ONE twisting onto its handlebar mount" role="img"></canvas></div>
+      </div>
+    </section>
+
+    <!-- SCREENS (scroll story on desktop, tap grid on mobile) -->
+    <section class="screens dark" id="screens">
+      <div class="screens-sticky">
+        <div class="screens-head reveal">
+          <p class="kicker">At a glance</p>
+          <h2>Every turn. Every lean. <span class="accent">Every ride.</span></h2>
+          <p class="screens-hint">Captured from the real RYDEX ONE firmware.</p>
+        </div>
+        <div class="screens-body">
+          <div class="screens-device">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="device-stack">
+              <img class="show" id="screenA" src="assets/device-nav.webp" alt="RYDEX ONE showing navigation" width="719" height="1000">
+              <img id="screenB" src="assets/device-nav.webp" alt="" width="719" height="1000" aria-hidden="true">
+            </div>
+          </div>
+          <div class="screen-side">
+            <div class="screen-text" aria-live="polite">
+              <h3 id="screenTitle">Navigation</h3>
+              <p id="screenCaption">Turn-by-turn with a live road map, your speed and time to the turn.</p>
+            </div>
+            <div class="screen-grid" role="list">
+              <button class="screen-chip active" role="listitem" data-img="device-nav" data-cap="Turn-by-turn with a live road map, your speed and time to the turn."><img src="assets/screen-nav.webp" alt="" loading="lazy"><span>Navigation</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-arrive" data-cap="You're there. The ride is saved."><img src="assets/screen-arrive.webp" alt="" loading="lazy"><span>Arrival</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-summary" data-cap="Distance, duration, average and top speed of the ride."><img src="assets/screen-summary.webp" alt="" loading="lazy"><span>Ride summary</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-compass" data-cap="Your heading, live, from the built-in magnetometer."><img src="assets/screen-compass.webp" alt="" loading="lazy"><span>Compass</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-lean" data-cap="Lean left and right, with your maximum. Estimated from the motion sensor."><img src="assets/screen-lean.webp" alt="" loading="lazy"><span>Lean angle</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-settings" data-cap="Set the brightness right on the device."><img src="assets/screen-brightness.webp" alt="" loading="lazy"><span>Brightness</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-calibrate" data-cap="Set upright once for the lean sensor. Redo it if the mount moves."><img src="assets/screen-calibrate.webp" alt="" loading="lazy"><span>Calibration</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-ridedata" data-cap="Your last ride, speeds and total distance."><img src="assets/screen-ridedata.webp" alt="" loading="lazy"><span>Ride data</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-charging" data-cap="Charging over USB-C, with the battery level."><img src="assets/screen-charging.webp" alt="" loading="lazy"><span>Charging</span></button>
+              <button class="screen-chip" role="listitem" data-img="device-about" data-cap="Firmware, phone connection, battery and sensor status."><img src="assets/screen-about.webp" alt="" loading="lazy"><span>About</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTROLS -->
+    <section class="controls light">
+      <div class="copy reveal">
+        <p class="kicker">Controls &amp; charging</p>
+        <h2>Two buttons on the right.<br><span class="accent">USB-C on the left.</span></h2>
+        <p>The top button moves between screens. The bottom one opens settings and goes back. Real buttons you can find with gloves on, and USB-C charging from any phone charger.</p>
+      </div>
+      <div class="pair reveal">
+        <img src="assets/device-buttons.webp" alt="The two buttons on the right side of RYDEX ONE" width="784" height="1000" loading="lazy">
+        <img src="assets/device-usb.webp" alt="A USB-C cable plugged into the left side of RYDEX ONE" width="927" height="1000" loading="lazy">
+      </div>
+    </section>
+
+    <!-- INSIDE (scroll scrub + callouts) -->
+    <section class="scrub light inside" id="inside" data-seq="exploded" aria-label="Inside RYDEX ONE">
+      <div class="sticky">
+        <div class="scrub-copy">
+          <p class="kicker">Inside</p>
+          <h2 class="stepper">
+            <span data-from="-9" data-to="0.45">Take a look</span>
+            <span data-from="0.45" data-to="9">Take a look <em class="accent">inside.</em></span>
+          </h2>
+          <p>From the round AMOLED display down to the bar clamp. Scroll to take it apart.</p>
+          <div class="scrub-bar" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="scrub-stage">
+          <div class="callout-box">
+            <canvas aria-label="RYDEX ONE separating into its parts" role="img"></canvas>
+            <div class="callouts" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECS -->
+    <section class="specs-sec light">
+      <div class="section-head reveal">
+        <p class="kicker">Specifications</p>
+        <h2>The details.</h2>
+      </div>
+      <dl class="spec-grid reveal">
+        <div><dt>Display</dt><dd>1.75″ round AMOLED, 466 × 466</dd></div>
+        <div><dt>Processor</dt><dd>ESP32-S3</dd></div>
+        <div><dt>Sensors</dt><dd>6-axis motion sensor (lean angle), magnetometer (compass)</dd></div>
+        <div><dt>Connection</dt><dd>Bluetooth LE to the RYDEX phone app</dd></div>
+        <div><dt>Power</dt><dd>Rechargeable battery, USB-C charging</dd></div>
+        <div><dt>Controls</dt><dd>Two buttons, right side</dd></div>
+        <div><dt>Mount</dt><dd>Quarter-turn twist-lock, angle-adjustable knuckle, clamp for 22.2 mm bars</dd></div>
+        <div><dt>Status</dt><dd>Working prototype. Specifications may change before release.</dd></div>
+      </dl>
+    </section>
+
+    <!-- BAR -->
+    <section class="bar light">
+      <img class="bar-img reveal" src="assets/device-bar.webp" alt="RYDEX ONE mounted on a handlebar, showing the ride summary" width="1080" height="1039" loading="lazy">
+    </section>
+
+    <!-- UPDATES -->
+    <section class="updates dark" id="updates">
+      <div class="reveal">
+        <img src="assets/rydex-logo-dark.png" alt="RYDEX" width="220">
+        <h2>Built for the journey.</h2>
+        <p>RYDEX ONE is a working prototype, designed and built in Bengaluru. Follow the build, or write to us.</p>
+        <div class="ctas center">
+          <a class="btn primary" href="https://www.instagram.com/gridandgears.in/" target="_blank" rel="noopener">Instagram @gridandgears.in</a>
+          <a class="btn ghost" href="mailto:hello@gridandgears.in?subject=RYDEX%20ONE">hello@gridandgears.in</a>
+        </div>
+        <p class="small">RYDEX on Instagram: <a href="https://www.instagram.com/rydex.gg/" target="_blank" rel="noopener">@rydex.gg</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">GRID <span>&amp;</span> GEARS</div>
+    <p>RYDEX is a product line of Grid &amp; Gears. © <span id="year">2026</span> Grid &amp; Gears, Bengaluru.</p>
+    <p class="small">App map imagery © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, via Protomaps.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
