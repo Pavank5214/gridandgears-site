@@ -41,6 +41,9 @@ em { font-style: normal; }
 }
 .brand { font-weight: 650; letter-spacing: 0.22em; font-size: 15px; text-decoration: none; color: var(--ink-dark); }
 .brand span { color: var(--accent); }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand img { width: 30px; height: 30px; }
+.footer .brand img { width: 26px; height: 26px; }
 .nav nav { display: flex; gap: clamp(12px, 2.4vw, 30px); align-items: center; font-size: 14px; }
 .nav nav a { text-decoration: none; color: var(--muted-dark); transition: color .2s; }
 .nav nav a:hover, .nav nav a.on { color: var(--ink-dark); }
